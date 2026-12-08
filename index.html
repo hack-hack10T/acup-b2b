@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A CUP BUSINESS: кофе в офис, 2 500 ₽/кг</title>
+<meta name="description" content="Кофе в зёрнах для офиса. Лот 01, 2 500 ₽ за килограмм, от 10 кг, доставка по Москве включена. Дегустация до заказа.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="A CUP BUSINESS: кофе в офис">
+<meta property="og:description" content="2 500 ₽ за килограмм, от 10 кг, доставка по Москве включена. Дегустация до заказа.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='18' font-weight='700' fill='%23fff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1d1d1f; --copper:#bd8259; --coffee:#7a4428; --cream:#eee2d7;
+  --line:rgba(255,255,255,.12); --dim:rgba(255,255,255,.5);
+  --ease:cubic-bezier(.22,.82,.24,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:#000;color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding-top:14px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
+.top b{color:#fff;font-weight:600}
+.dot{width:4px;height:4px;border-radius:50%;background:var(--copper);display:inline-block;margin:0 7px;vertical-align:2px}
+
+h1{margin:18px 0 0;font-weight:600;font-size:34px;line-height:1.0;letter-spacing:-.032em;max-width:15ch}
+h1 .num{color:var(--copper)}
+.lead{margin:12px 0 0;font-size:14px;line-height:1.42;color:rgba(255,255,255,.68);max-width:40ch}
+.lead b{color:#fff;font-weight:500}
+
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:14px 0 0}
+.price div{background:#000;padding:11px 2px 12px}
+.price span{display:block;font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+.price strong{font-size:18.5px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.price strong i{font-style:normal;font-size:11px;font-weight:500;color:var(--dim);letter-spacing:0}
+
+.rows{margin:12px 0 0;border-top:1px solid var(--line)}
+.row{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row .k{flex:0 0 74px;font-size:9px;letter-spacing:.09em;text-transform:uppercase;color:var(--copper);line-height:1.3}
+.row .v{flex:1;font-size:12.8px;line-height:1.35;color:rgba(255,255,255,.84)}
+.row .v em{font-style:normal;color:var(--dim)}
+
+.taste{margin:14px 0 0;padding:14px 15px;background:var(--cream);color:var(--ink);border-radius:14px}
+.taste .mark{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--coffee);font-weight:600;margin-bottom:4px}
+.taste p{margin:0;font-size:13px;line-height:1.35;color:#2b2018}
+.taste p b{font-weight:600}
+
+.cta{margin:14px 0 0;display:grid;grid-template-columns:1.15fr .85fr;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 10px;border-radius:999px;background:var(--copper);color:#1a1008;font-size:13px;font-weight:600;transition:transform .25s var(--ease),background .25s var(--ease);text-align:center}
+.btn:hover{background:#c98f66}
+.btn:active{transform:scale(.985)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.28);font-weight:500;font-size:12px}
+.btn.ghost:hover{background:rgba(255,255,255,.06)}
+
+.foot{margin:12px 0 0;padding:11px 0 calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:10px;line-height:1.5;color:rgba(255,255,255,.4)}
+.foot b{color:rgba(255,255,255,.6);font-weight:500}
+
+@media (min-width:900px){
+  .wrap{padding:0 40px}
+  .top{padding-top:26px;font-size:12px}
+  .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start;margin-top:10px}
+  h1{font-size:62px;letter-spacing:-.04em;margin-top:34px;max-width:13ch}
+  .lead{font-size:17px;margin-top:18px;max-width:34ch}
+  .price{margin-top:30px}
+  .price div{padding:13px 6px 14px}
+  .price span{font-size:9.5px}
+  .price strong{font-size:24px}
+  .price strong i{font-size:12px}
+  .rows{margin-top:26px}
+  .row{padding:12px 0;gap:14px}
+  .row .k{flex-basis:105px;font-size:10px}
+  .row .v{font-size:14.5px}
+  .taste{margin-top:30px;padding:20px 22px;border-radius:20px}
+  .taste .mark{font-size:11px}
+  .taste p{font-size:14.5px}
+  .cta{margin-top:24px;grid-template-columns:1fr;gap:10px}
+  .btn{min-height:52px;font-size:15px}
+  .btn.ghost{font-size:14px}
+  .foot{margin-top:28px;font-size:11px;padding-bottom:30px}
+}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:#fff;color:#000}
+  .top{color:#555}.top b{color:#000}
+  h1{color:#000;font-size:32pt;max-width:16ch}h1 .num{color:#8a5a34}
+  .lead{color:#333;font-size:12pt}.lead b{color:#000}
+  .price{background:#000;border-color:#000}.price div{background:#fff;color:#000}
+  .price span{color:#666}.price strong i{color:#555}
+  .rows,.row{border-color:#ccc}
+  .row .k{color:#8a5a34;font-size:9pt}.row .v{color:#111;font-size:11pt}.row .v em{color:#555}
+  .taste{background:#f2ece5;border:1px solid #ddd;color:#111}
+  .taste p{color:#222;font-size:11pt}
+  .btn{background:#000;color:#fff;border:0}
+  .btn.ghost{background:#fff;color:#000;border:1px solid #000}
+  .foot{border-color:#ccc;color:#555}.foot b{color:#000}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <div class="top">
+    <span><b>A CUP</b><span class="dot"></span>BUSINESS</span>
+    <span>Москва · кофе в офис</span>
+  </div>
+
+  <div class="grid">
+    <section>
+      <h1>Кофе в офис. <span class="num">2 500 ₽</span> за кг, доставка включена.</h1>
+      <p class="lead">Лот 01, Бразилия: шоколад, карамель, орех. Обжарка под эспрессо. <b>От 10 кг, 25 000 ₽ за поставку, около 45 ₽ за чашку</b> при дозе 18 г.</p>
+
+      <div class="price">
+        <div><span>Килограмм</span><strong>2 500 <i>₽</i></strong></div>
+        <div><span>Минимум</span><strong>10 <i>кг</i></strong></div>
+        <div><span>Доставка</span><strong>0 <i>₽</i></strong></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="rows">
+        <div class="row"><div class="k">В зёрнах</div><div class="v">Лот 01, фасовка 1 кг, от 10 до 1000 кг <em>· 2 500 ₽/кг</em></div></div>
+        <div class="row"><div class="k">Дрипы</div><div class="v">Четыре сорта, 8 порций в коробке, от 50 коробок <em>· если в офисе чайник</em></div></div>
+        <div class="row"><div class="k">Капсулы</div><div class="v">Nespresso Original, 10 шт, 499 ₽, от 100 коробок <em>· предзаказ</em></div></div>
+        <div class="row"><div class="k">Ваш бренд</div><div class="v">Частная маркировка под бренд компании <em>· объём обсуждаем</em></div></div>
+      </div>
+
+      <div class="taste">
+        <div class="mark">Дегустация</div>
+        <p><b>Килограмм на пробу привезём бесплатно, до заказа.</b> Заварим при вас, посчитаем объём под команду.</p>
+      </div>
+
+      <div class="cta">
+        <a class="btn" href="https://t.me/Arcady_ya?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D0%BE%20%D0%BF%D0%BE%D0%B2%D0%BE%D0%B4%D1%83%20%D0%BA%D0%BE%D1%84%D0%B5%20%D0%B2%20%D0%BE%D1%84%D0%B8%D1%81.">Написать в Telegram</a>
+        <a class="btn ghost" href="mailto:info@%D0%B0%D0%BA%D0%B0%D0%BF.%D1%80%D1%84?subject=%D0%9A%D0%BE%D1%84%D0%B5%20%D0%B2%20%D0%BE%D1%84%D0%B8%D1%81">info@акап.рф</a>
+      </div>
+
+      <div class="foot">
+        <span><b>Поставщик:</b> ИП Дмитриев М.А., ИНН 772453231807, ОГРНИП 326774600792739. Оплата по счёту или на сайте. Дату поставки подтверждает менеджер. Кофемашина подбирается отдельно от кофе.</span>
+      </div>
+    </section>
+  </div>
+
+</main>
+</body>
+</html>
